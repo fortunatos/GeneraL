@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -100,7 +101,7 @@
         );
     }
 
-    /* PAGE - CARD ALWAYS AT THE TOP */
+    /* PAGE - CENTERED CARD */
 
     .page {
       position: relative;
@@ -111,10 +112,11 @@
       min-height: 100dvh;
 
       display: flex;
-      align-items: flex-start;
+      align-items: center;
       justify-content: center;
 
-      padding: 8px 12px 20px;
+      padding: 8px 12px;
+
       overflow: visible;
     }
 
@@ -126,9 +128,9 @@
       width: 100%;
       max-width: 430px;
 
-      margin-top: 0;
+      margin: auto;
 
-      padding: clamp(15px, 4vh, 32px) 22px;
+      padding: clamp(12px, 2.5vh, 24px) 22px;
 
       text-align: center;
 
@@ -176,7 +178,7 @@
       gap: 8px;
 
       padding: 8px 13px;
-      margin-bottom: clamp(12px, 2.5vh, 22px);
+      margin-bottom: clamp(10px, 2vh, 18px);
 
       border-radius: 30px;
 
@@ -204,10 +206,10 @@
     /* ISABELLA ICON */
 
     .icon {
-      width: clamp(58px, 10vh, 84px);
-      height: clamp(58px, 10vh, 84px);
+      width: clamp(58px, 9vh, 84px);
+      height: clamp(58px, 9vh, 84px);
 
-      margin: 0 auto clamp(10px, 2vh, 18px);
+      margin: 0 auto clamp(8px, 1.5vh, 16px);
 
       display: flex;
       align-items: center;
@@ -270,9 +272,9 @@
       color: #d1c8dc;
 
       font-size: clamp(12px, 1.8vh, 14px);
-      line-height: 1.55;
+      line-height: 1.5;
 
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
 
     .subtitle strong {
@@ -283,8 +285,8 @@
     /* HIGHLIGHT */
 
     .highlight {
-      margin: 0 0 16px;
-      padding: 11px;
+      margin: 0 0 13px;
+      padding: 10px;
 
       border-radius: 15px;
 
@@ -307,7 +309,7 @@
     .buttons {
       display: flex;
       flex-direction: column;
-      gap: 9px;
+      gap: 8px;
 
       width: 100%;
     }
@@ -321,9 +323,9 @@
       gap: 10px;
 
       width: 100%;
-      min-height: 49px;
+      min-height: 47px;
 
-      padding: 12px;
+      padding: 11px;
 
       border-radius: 15px;
 
@@ -413,7 +415,7 @@
       flex-wrap: wrap;
       gap: 8px;
 
-      margin-top: 14px;
+      margin-top: 12px;
 
       color: #aaa1b6;
       font-size: 10px;
@@ -428,8 +430,8 @@
     /* FOOTER */
 
     .footer {
-      margin-top: 13px;
-      padding-top: 12px;
+      margin-top: 11px;
+      padding-top: 10px;
 
       border-top: 1px solid rgba(255, 255, 255, .07);
 
@@ -447,84 +449,98 @@
 
     @media (max-height: 700px) {
       .card {
-        padding-top: 12px;
-        padding-bottom: 12px;
+        padding-top: 10px;
+        padding-bottom: 10px;
       }
 
       .status {
-        margin-bottom: 10px;
-      }
-
-      .icon {
         margin-bottom: 8px;
       }
 
+      .icon {
+        margin-bottom: 7px;
+      }
+
+      h1 {
+        margin-bottom: 7px;
+      }
+
+      .subtitle {
+        margin-bottom: 9px;
+      }
+
       .highlight {
-        margin-bottom: 10px;
+        margin-bottom: 9px;
+        padding: 8px;
       }
 
       .trust {
-        margin-top: 10px;
+        margin-top: 8px;
       }
 
       .footer {
-        margin-top: 9px;
-        padding-top: 8px;
+        margin-top: 8px;
+        padding-top: 7px;
       }
     }
 
     /* VERY SHORT SCREENS */
 
     @media (max-height: 580px) {
+      .page {
+        padding-top: 5px;
+        padding-bottom: 5px;
+      }
+
       .status {
         padding: 5px 10px;
         font-size: 9px;
-        margin-bottom: 7px;
+        margin-bottom: 6px;
       }
 
       .icon {
-        width: 48px;
-        height: 48px;
-        font-size: 27px;
-        margin-bottom: 6px;
+        width: 46px;
+        height: 46px;
+        font-size: 26px;
+        margin-bottom: 5px;
       }
 
       h1 {
         font-size: 22px;
-        margin-bottom: 6px;
+        margin-bottom: 5px;
       }
 
       .subtitle {
         font-size: 11px;
-        line-height: 1.4;
-        margin-bottom: 8px;
+        line-height: 1.35;
+        margin-bottom: 7px;
       }
 
       .highlight {
         font-size: 10px;
-        padding: 7px;
-        margin-bottom: 8px;
+        padding: 6px;
+        margin-bottom: 7px;
       }
 
       .btn {
-        min-height: 40px;
-        padding: 8px;
+        min-height: 38px;
+        padding: 7px;
         font-size: 12px;
       }
 
       .buttons {
-        gap: 6px;
+        gap: 5px;
       }
 
       .trust {
-        margin-top: 7px;
+        margin-top: 6px;
         font-size: 9px;
       }
 
       .footer {
         font-size: 9px;
-        margin-top: 7px;
-        padding-top: 6px;
+        margin-top: 6px;
+        padding-top: 5px;
       }
     }
 
@@ -543,19 +559,6 @@
 </head>
 
 <body>
-
-
-<script>
-  window.addEventListener('load', function () {
-    function scrollToBottom() {
-      window.scrollTo(0, document.documentElement.scrollHeight);
-    }
-
-    scrollToBottom();
-    setTimeout(scrollToBottom, 100);
-  });
-</script>
-
 
   <main class="page">
 
