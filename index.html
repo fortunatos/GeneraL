@@ -97,7 +97,7 @@
         );
     }
 
-    /* MAIN PAGE */
+    /* PAGE - CARD ALWAYS AT THE TOP */
 
     .page {
       position: relative;
@@ -108,10 +108,10 @@
       height: 100dvh;
 
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       justify-content: center;
 
-      padding: 12px;
+      padding: 8px 12px 0;
       overflow: hidden;
     }
 
@@ -122,7 +122,10 @@
 
       width: 100%;
       max-width: 430px;
-      max-height: 100%;
+      max-height: calc(100% - 8px);
+
+      margin-top: 0;
+
       overflow: hidden;
 
       padding: clamp(15px, 4vh, 32px) 22px;
@@ -595,23 +598,17 @@
       </div>
 
       <div class="trust">
-
         <span>🔒 Privacy matters</span>
-
         <span>💜 You're welcome here</span>
-
         <span>✨ Easy to get started</span>
-
       </div>
 
       <div class="footer">
-
         <strong>18+ Only.</strong>
 
         By continuing, you confirm that you are at least
         18 years old or have reached the legal age required
         in your jurisdiction.
-
       </div>
 
     </section>
